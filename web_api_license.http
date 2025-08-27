@@ -1,0 +1,6 @@
+@web_api_license_HostAddress = http://localhost:5048
+
+GET {{web_api_license_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
