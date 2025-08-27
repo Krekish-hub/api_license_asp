@@ -1,0 +1,6 @@
+﻿services:
+  web_api_license:
+    image: web_api_license
+    build:
+      context: .
+      dockerfile: Dockerfile
